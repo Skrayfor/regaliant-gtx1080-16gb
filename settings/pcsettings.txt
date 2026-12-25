@@ -1,0 +1,17 @@
+# PC settings (the game's SETTINGS screen, PC tab); written by the port
+Setting_PC_AntiAliasing = 0
+Setting_PC_AspectRatio = 0
+Setting_PC_Bloom = 0
+Setting_PC_FrameRateLimit = 1
+Setting_PC_GeometryDetail = 0
+Setting_PC_HdrOutput = 1
+Setting_PC_MouseMotionBlur = 2
+Setting_PC_PerfOverlay = 1
+Setting_PC_RenderScale = 4
+Setting_PC_ShadowDistance = 0
+Setting_PC_Sharpness = 1
+Setting_PC_TextureDetail = 2
+Setting_PC_TextureFiltering = 0
+Setting_PC_UpscaleMode = 1
+Setting_PC_Vignette = 0
+Setting_PC_WindowMode = 2

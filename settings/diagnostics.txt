@@ -1,0 +1,17 @@
+﻿# Diagnostic switches (read by Regaliant at start; see README)
+DS_RENDERER=main
+# 8 GB card: let the texture cache keep more before evicting (tested 75/65 with top-out:
+# 0 over-budget/alloc failures; fewer/smaller hitches than 55/45, 65/55 and 72/62)
+DS_VRAM_HIGH=75
+DS_VRAM_LOW=65
+# keep other processes' video memory in the eviction room calculation
+DS_VRAM_OTHERS=1024
+# give back cold mirror pages later (flips; 300 = 10 s at 30 fps): fewer re-faults of the mirror
+DS_MIRROR_COLD=300
+# no GPU detiling: large uploads were taking up to ~0.9 GB of transient video memory
+# for their detile buffers right in the middle of the level-load burst; detile on the CPU instead
+DS_GPU_DETILE=0
+# large block-compressed textures (>=512 px) made without their top mip:
+# frees the top mips (~2.7 GB in the final run's log: "textures without their top level 2826
+# (2720 MiB, 7704 MiB left out)"), keeping the load burst inside the 8 GB budget
+DS_TOP_OUT=1
